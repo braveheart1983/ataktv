@@ -80,7 +80,7 @@ https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
 #EXTINF:-1 group-title="📢 HABER" tvg-id="cnbce" tvg-logo="https://s.cnbce.com/dist/images/logo.png" ,CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 group-title="📢 HABER" tvg-id="akit" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/c/cf/Akit_TV.png" ,Akit
-https://patitv1.dev.tc/yt1/akit.m3u8
+http://45.88.139.156/yt1/akit.m3u8
 #EXTINF:-1 group-title="📢 HABER" tvg-id="olayturk" tvg-logo="https://cdn.technettv.com/channel/15219/logo_256_1699951464.png" ,OlayTürk
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/chunks.m3u8
 #EXTINF:-1 group-title="📢 HABER" tvg-id="ilketv" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" ,İlke TV
@@ -91,8 +91,6 @@ https://tv100.daioncdn.net/tv100/tv100_1080p.m3u8?app=web
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 #EXTINF:-1 group-title="📢 HABER" tvg-id="" tvg-logo="https://cdn.technettv.com/channel/29520/logo_256_1733832303.jpg" ,Haber 61
 https://cdn1-haber61tv.yayin.com.tr/haber61tv/haber61tv/chunklist_w58404556_b2128000.m3u8
-#EXTINF:-1 group-title="🎥 SİNEMA" tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/braveheart1983/ataktv/refs/heads/main/images/boncuktv.png" ,Boncuk TV 7/24
-http://104.238.23.191/BoncukTV/live/index.m3u8
 #EXTINF:-1 group-title="🎥 SİNEMA" tvg-id="sinemaaile" tvg-name="Sinema Aile" tvg-logo="https://tvlogolar.xyz/europa/turkey/sinema-aile-tr.png" ,Sinema Aile
 https://nord.ayakkabiparti.lol/sinemaaile/index.m3u8
 #EXTINF:-1 group-title="🎥 SİNEMA" tvg-id="sinemaaksiyon" tvg-name="Sinema Aksiyon" tvg-logo="https://tvlogolar.xyz/europa/turkey/sinema-aksiyon-tr.png" ,Sinema Aksiyon
