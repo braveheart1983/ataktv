@@ -1271,3 +1271,733 @@ acestream://5f9b19c57195cc28ab81e0ec8cad03b55118687a
 acestream://4b4907de51ec11087d4bed5876f2a0c68264f442
 #EXTINF:-1 tvg-logo="http://www.goltv.tv/logo_gol.jpg" group-title="ABD",[ABD] ESPN 2
 acestream://664eb5fe460b96941aed633959a845b185cd8394
+#EXTINF:-1 tvg-id="SINEMATV 1001>Ace" tvg-name="SINEMATV 1001>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",SINEMATV 1001>Ace
+http://127.0.0.1:6878/ace/getstream?id=2aeead5e58ba09558a45d6b38ba0b03923aa195a&pid=48462
+
+#EXTINF:-1 tvg-id="SINEMATV 1002>Ace" tvg-name="SINEMATV 1002>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",SINEMATV 1002>Ace
+http://127.0.0.1:6878/ace/getstream?id=e2318b9e98ed6b6319af6740b0b4bb7ce1e138c4&pid=21733
+
+#EXTINF:-1 tvg-id="360>ace" tvg-name="360>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/360_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",360>ace
+http://127.0.0.1:6878/ace/getstream?id=d098ae6527c35392739f1f6acf4a334e343ee799&pid=37306
+
+#EXTINF:-1 tvg-id="ATV>ace" tvg-name="ATV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Atv_logo_2013.png" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",ATV>ace
+http://127.0.0.1:6878/ace/getstream?id=5a92f2385120a631f0d9f08e5629a4d9c3be2e10&pid=151
+
+#EXTINF:-1 tvg-id="BEYAZ TV>ace" tvg-name="BEYAZ TV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Beyaz_TV_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",BEYAZ TV>ace
+http://127.0.0.1:6878/ace/getstream?id=c9937167ca3994c70d307139ee3ae61b1af5a209&pid=32574
+
+#EXTINF:-1 tvg-id="KANAL AVRUPA>ace" tvg-name="KANAL AVRUPA>ace" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",KANAL AVRUPA>ace
+http://127.0.0.1:6878/ace/getstream?infohash=703d3ebe2fa2e35400a47c7f0a679fec985294ce&pid=746
+
+#EXTINF:-1 tvg-id="KANAL D>ace" tvg-name="KANAL D>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/53/Kanal_D_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",KANAL D>ace
+http://127.0.0.1:6878/ace/getstream?id=ca0335107bbfee66cdffd941d37bbb9dc7494476&pid=1918
+
+#EXTINF:-1 tvg-id="KANAL7>ace" tvg-name="KANAL7>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Kanal_7_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",KANAL7>ace
+http://127.0.0.1:6878/ace/getstream?id=1df407e695c1ad8da3f6adb7e6ab877682139494&pid=38873
+
+#EXTINF:-1 tvg-id="SHOW TV>ace" tvg-name="SHOW TV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Show_TV_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",SHOW TV>ace
+http://127.0.0.1:6878/ace/getstream?id=f95c056c3b3288c99102f0b0144be7b0bf02e914&pid=27991
+
+#EXTINF:-1 tvg-id="STAR TV>ace" tvg-name="STAR TV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/Star_TV_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",STAR TV>ace
+http://127.0.0.1:6878/ace/getstream?id=e43d5becfc683801478210b081d9f45f9b6066b9&pid=2832
+
+#EXTINF:-1 tvg-id="TRT 1>ace" tvg-name="TRT 1>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/TRT_1_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT 1>ace
+http://127.0.0.1:6878/ace/getstream?id=d4384fd1b8d17bb4e31e60c9edce0c4a8f3fe1fb&pid=3275
+
+#EXTINF:-1 tvg-id="TRT AVAZ>ace" tvg-name="TRT AVAZ>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/TRT_Avaz_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT AVAZ>ace
+http://127.0.0.1:6878/ace/getstream?id=055a15cad8cbe360a5a44f33ec637633d5a0cc20&pid=48529
+
+#EXTINF:-1 tvg-id="TRT MECLİS>ace" tvg-name="TRT MECLİS>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/TRT_1_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT MECLİS>ace
+http://127.0.0.1:6878/ace/getstream?id=8385188c9ae78dd8efd80ac061eb863d264d8f4f&pid=45425
+
+#EXTINF:-1 tvg-id="TRT TÜRK>ace" tvg-name="TRT TÜRK>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/TRT_Turk_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT TÜRK>ace
+http://127.0.0.1:6878/ace/getstream?id=141b68abaab7134755155756790b9149135a833f&pid=27893
+
+#EXTINF:-1 tvg-id="TRT WORLD>ace" tvg-name="TRT WORLD>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/TRT_World_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT WORLD>ace
+http://127.0.0.1:6878/ace/getstream?id=53dfaf9cd27ca288870b138e31f77fff8629a188&pid=9637
+
+#EXTINF:-1 tvg-id="TRT2>ace" tvg-name="TRT2ı>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/TRT_2_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT2>ace
+http://127.0.0.1:6878/ace/getstream?id=3687a7780ab0568b01aef47f6b538f0396dde67c&pid=40293
+
+#EXTINF:-1 tvg-id="TV2>ace" tvg-name="TV2>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Tv2_Turkey_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TV2>ace
+http://127.0.0.1:6878/ace/getstream?id=82cbbdda640413a55e9dda3b2e9471cbeffa983a&pid=45362
+
+#EXTINF:-1 tvg-id="TV8>ace" tvg-name="TV8>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/Tv8_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TV8>ace
+http://127.0.0.1:6878/ace/getstream?id=4900019edaad4d975d4e258228f90b0c448b178a&pid=658
+
+#EXTINF:-1 tvg-name="A TV HD" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",A TV HD
+http://127.0.0.1:6878/ace/getstream?infohash=4a10119e28e698bb157246c3d825628e383af209&pid=160
+
+#EXTINF:-1 tvg-name="360 HD" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",360 HD
+http://127.0.0.1:6878/ace/getstream?infohash=8a11d6507d3e71bb4cd86ac91bcb84553689fdcb&pid=37
+
+#EXTINF:-1 tvg-name="Dream Turk" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",Dream Turk
+http://127.0.0.1:6878/ace/getstream?infohash=d6d50afb373768257a51b56d921bebf29a5c39ff&pid=399
+
+#EXTINF:-1 tvg-name="NR1 Turk TV" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",NR1 Turk TV
+http://127.0.0.1:6878/ace/getstream?infohash=8a674e917b45e0331a2e6b927b32f5a471c5d9a1&pid=800
+
+#EXTINF:-1 tvg-name="TRT Muzik" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT Muzik
+http://127.0.0.1:6878/ace/getstream?infohash=784a20f6c0b1d1890bc99677d3d95adfbd124f93&pid=1192
+
+#EXTINF:-1 tvg-name="EURO D" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",EURO D
+http://192.168.0.10:6878/ace/getstream?infohash=68d7f91aec4dae4738b4e0a198474d84460d846b&pid=434
+
+#EXTINF:-1 tvg-id="24TV>ace" tvg-name="24TV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/24_TV_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",24TV>ace
+http://127.0.0.1:6878/ace/getstream?id=f8c9e145c6be5536243e86644afd8c8bda20ca62&pid=22216
+
+#EXTINF:-1 tvg-id="A HABER>ace" tvg-name="A HABER>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5c/A_Haber_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",A HABER>ace
+http://127.0.0.1:6878/ace/getstream?id=8cbc6863e3072ab4fca0f26b076fdc046b3c683d&pid=27818
+
+#EXTINF:-1 tvg-id="AnnTV>Ace" tvg-name="AnnTV>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/NTV_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",AnnTV>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=f662b8a6af1f7e686d61d3b32e7b3d15355e92fd&pid=180
+
+#EXTINF:-1 tvg-id="BEİN SPOR HABER>Ace" tvg-name="BEİN SPOR HABER>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",BEİN SPOR HABER>Ace
+http://127.0.0.1:6878/ace/getstream?id=47c1b3a68d03bd190fed521d144ad08fa0f195f3&pid=10844
+
+#EXTINF:-1 tvg-id="CNN TÜRK>ace" tvg-name="CNN TÜRK>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/CNN_Turk_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",CNN TÜRK>ace
+http://127.0.0.1:6878/ace/getstream?id=dbbf25af5c60d5b5926cfd457de4336c3307efc5&pid=9539
+
+#EXTINF:-1 tvg-id="CNN us>ace" tvg-name="CNN us>ace" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",CNN us>ace
+http://127.0.0.1:6878/ace/getstream?infohash=04f3e6773c11ab733be1be222e62953fb31ecb5f&pid=396
+
+#EXTINF:-1 tvg-id="DHA>ace" tvg-name="DHA>ace" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",DHA>ace
+http://127.0.0.1:6878/ace/getstream?infohash=67e61513bfecb88e7fcc093947433ea0b69da11e&pid=455
+
+#EXTINF:-1 tvg-id="EKO TÜRK>ace" tvg-name="EKO TÜRK>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",EKO TÜRK>ace
+http://127.0.0.1:6878/ace/getstream?id=ab3c1dd7235dae249588d6b7b7a408b3d7d381b5&pid=6233
+
+#EXTINF:-1 tvg-id="EKOL TV>Ace" tvg-name="EKOL TV>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",EKOL TV>Ace
+http://127.0.0.1:6878/ace/getstream?id=62c4aa7c552faf96168b6462c0cf7971c080b79f&pid=45966
+
+#EXTINF:-1 tvg-id="HABER GLOBAL>ace" tvg-name="HABER GLOBAL>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Haber_Global_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",HABER GLOBAL>ace
+http://127.0.0.1:6878/ace/getstream?id=ef09a4a6535a7f91ecf0edc60c464cea711760f0&pid=46955
+
+#EXTINF:-1 tvg-id="HABER TÜRK>ace" tvg-name="HABER TÜRK>ace" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",HABER TÜRK>ace
+http://127.0.0.1:6878/ace/getstream?id=5a90df96d912000eae438ab2b10368dc0574cc61&pid=43645
+
+#EXTINF:-1 tvg-id="HABER61>ace" tvg-name="HABER61>ace" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",HABER61>ace
+http://127.0.0.1:6878/ace/getstream?id=8742cd04248bcb1a953dd741826dce5569c568fe&pid=15021
+
+#EXTINF:-1 tvg-id="HALK TV>ace" tvg-name="HALK TV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Halk_TV_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",HALK TV>ace
+http://127.0.0.1:6878/ace/getstream?id=d7808d4a6db17036e485e34dba4785471b04575f&pid=35028
+
+#EXTINF:-1 tvg-id="KRT>ace" tvg-name="KRT>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/KRT_TV_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",KRT>ace
+http://127.0.0.1:6878/ace/getstream?infohash=d76c1781b0bfd69bc1f7d4dfa66b7b454eca8bab&pid=777
+
+#EXTINF:-1 tvg-id="NTV>ace" tvg-name="NTV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/NTV_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",NTV>ace
+http://127.0.0.1:6878/ace/getstream?id=412cae2e35e946f29ae0801323ee992cbf5e0e94&pid=4916
+
+#EXTINF:-1 tvg-id="TELE1>ace" tvg-name="TELE1>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/Tele1_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",TELE1>ace
+http://127.0.0.1:6878/ace/getstream?infohash=ea31952df463f90d376806d264c954e273d0b921&pid=1405
+
+#EXTINF:-1 tvg-id="TRT HABER>ace" tvg-name="TRT HABER>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/TRT_Haber_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",TRT HABER>ace
+http://127.0.0.1:6878/ace/getstream?id=6f21947257ff458ca0cdaa51d38adf822661c40c&pid=21131
+
+#EXTINF:-1 tvg-id="TV100>ace" tvg-name="TV100>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/TV100_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",TV100>ace
+http://127.0.0.1:6878/ace/getstream?id=015ccd18da8c3c90a26c921db5e2af2eb5a6b555&pid=23490
+
+#EXTINF:-1 tvg-id="ÜLKE TV>ace" tvg-name="ÜLKE TV>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ulke_TV_logo.png" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",ÜLKE TV>ace
+http://127.0.0.1:6878/ace/getstream?id=23da70b7e21a5ee26ef32afd947ddc7e66928bf8&pid=18338
+
+#EXTINF:-1 tvg-id="BEİN MOVİE TÜRK>Ace" tvg-name="BEİN MOVİE TÜRK>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",BEİN MOVİE TÜRK>Ace
+http://127.0.0.1:6878/ace/getstream?id=1de17a996f8618578035dbc4c7ecbf4b0395d0f7&pid=24052
+
+#EXTINF:-1 tvg-id="DİZİ SMARTmax>Ace" tvg-name="DİZİ SMARTmax>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",DİZİ SMARTmax>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=50716378cfd818ebae0ffb81d9a533f01fc546ae&pid=478
+
+#EXTINF:-1 tvg-id="DİZİ SMARTpremium>Ace" tvg-name="DİZİ SMARTpremium>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",DİZİ SMARTpremium>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=2823072827ba892734e1ba132d1f3ba61f8463c2&pid=479
+
+#EXTINF:-1 tvg-id="FX>Ace" tvg-name="FX>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",FX>Ace
+http://127.0.0.1:6878/ace/getstream?id=ba95d17dc4f2c6710a5f42837f0fbbc023f710d2&pid=46724
+
+#EXTINF:-1 tvg-id="FİLM SCREAN>Ace" tvg-name="FİLM SCREAN>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",FİLM SCREAN>Ace
+http://127.0.0.1:6878/ace/getstream?id=6953f835f7337fb90df577c95084636542158fdb&pid=6079
+
+#EXTINF:-1 tvg-id="MovieSmart Classic>Ace" tvg-name="MovieSmart Classic>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",MovieSmart Classic>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=115360d941218ec8e8ed303e00a20fa1d966517d&pid=898
+
+#EXTINF:-1 tvg-id="MOVİE SMART TURK>Ace" tvg-name="MOVİE SMART TURK>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",MOVİE SMART TURK>Ace
+http://127.0.0.1:6878/ace/getstream?id=2bd20ae512bd540d535fba41da249e6ce1d1febd&pid=3991
+
+#EXTINF:-1 tvg-id="SINEMA AKSIYON>Ace" tvg-name="SINEMA AKSIYON>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",SINEMA AKSIYON>Ace
+http://127.0.0.1:6878/ace/getstream?id=2577a5ee5869ddf84d90ca20e9772a9643fd6488&pid=49773
+
+#EXTINF:-1 tvg-id="SINEMA KOMEDI>Ace" tvg-name="SINEMA KOMEDI>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",SINEMA KOMEDI>Ace
+http://127.0.0.1:6878/ace/getstream?id=9ae2993008d4b54d783a8bd8af35a99a7a4b09c3&pid=37501
+
+#EXTINF:-1 tvg-id="Spor Smart>Ace" tvg-name="Spor Smart>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",Spor Smart>Ace
+http://127.0.0.1:6878/ace/getstream?id=9bc4c83abc04cb94a885e9de9a88aef98285d564&pid=7561
+
+#EXTINF:-1 tvg-id="SporSmart2>Ace" tvg-name="SporSmart2>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",SporSmart2>Ace
+http://127.0.0.1:6878/ace/getstream?id=d634b448b68285e3fc175ac148c479d130fe4d4d&pid=14610
+
+#EXTINF:-1 tvg-id="SİNEMA AİLE>ace" tvg-name="SİNEMA AİLE>ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",SİNEMA AİLE>ace
+http://127.0.0.1:6878/ace/getstream?id=a75529b440194d667d8c94d1133a920faebad8e5&pid=13808
+
+#EXTINF:-1 tvg-id="SİNEMA2>Ace" tvg-name="SİNEMA2>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",SİNEMA2>Ace
+http://127.0.0.1:6878/ace/getstream?id=2dc3399e0a3838c8dae8d5ee6f70c3314708ae0d&pid=11022
+
+#EXTINF:-1 tvg-id="SİNEMA>Ace" tvg-name="SİNEMA>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",SİNEMA>Ace
+http://127.0.0.1:6878/ace/getstream?id=6c39acff088fd7f2fc692363b2351b52fd00c91a&pid=22858
+
+#EXTINF:-1 tvg-id="FX>NORMAL PLAYER" tvg-name="FX>NORMAL PLAYER" group-title="🔴 CANLI ⭐ ACESTREAM | Sinema",FX
+http://88.99.165.164:6878/ace/getstream?id=ba95d17dc4f2c6710a5f42837f0fbbc023f710d2&pid=46724
+
+#EXTINF:-1 tvg-id="BBC EART>Ace" tvg-name="BBC EART>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",BBC EART>Ace
+http://127.0.0.1:6878/ace/getstream?id=95e8ae652b5f5fa653be611aaac2f736dcf67ba2&pid=5172
+
+#EXTINF:-1 tvg-id="Canel+ Document>Ace" tvg-name="Canel+ Document>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",Canel+ Document>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=e1d1deb71ac36ed0b472654738ce91d11ae8ac5d&pid=328
+
+#EXTINF:-1 tvg-id="CS HİSTORY>Ace" tvg-name="CS HİSTORY>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",CS HİSTORY>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=a4678bc9f68c1da37c57fec8d822f80b82cd5af6&pid=411
+
+#EXTINF:-1 tvg-id="DISCOVERY>Ace" tvg-name="DISCOVERY>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Discovery_Channel_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",DISCOVERY>Ace
+http://127.0.0.1:6878/ace/getstream?id=1534834fc65764c8eaca43cf108e0b49158d8c68&pid=28538
+
+#EXTINF:-1 tvg-id="DMAX[DE]>Ace" tvg-name="DMAX[DE]>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",DMAX[DE]>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=46b0745f35cbc125ba35d4f363c0080164cc783b&pid=480
+
+#EXTINF:-1 tvg-id="H2[RU]>Ace" tvg-name="H2[RU]>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",H2[RU]>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=259cb14a1a9178a6b3f8228b25c057e0f1463ce7&pid=643
+
+#EXTINF:-1 tvg-id="HISTORY2>Ace" tvg-name="HISTORY2>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",HISTORY2>Ace
+http://127.0.0.1:6878/ace/getstream?id=74a5b047b55da353d7013f512126a21db313497b&pid=39111
+
+#EXTINF:-1 tvg-id="HISTORY[ukkzenru]>Ace" tvg-name="HISTORY[ukkzenru]>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",HISTORY[ukkzenru]>Ace
+http://127.0.0.1:6878/ace/getstream?id=b5e4d600404702a7d50e01e64f82ea1d26b68f63&pid=6647
+
+#EXTINF:-1 tvg-id="NAT GEO WİLD>Ace" tvg-name="NAT GEO WİLD>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/National_Geographic_Channel.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",NAT GEO WİLD>Ace
+http://127.0.0.1:6878/ace/getstream?id=cd966b57027f521c8d78251519b7cd8edc15f68a&pid=986
+
+#EXTINF:-1 tvg-id="National Geo>Ace" tvg-name="National Geo>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",National Geo>Ace
+http://127.0.0.1:6878/ace/getstream?id=4c6b1cfb90788850706d8eb179d4cbb84a73dc74&pid=46189
+
+#EXTINF:-1 tvg-id="TGRT BELGESEL>Ace" tvg-name="TGRT BELGESEL>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",TGRT BELGESEL>Ace
+http://127.0.0.1:6878/ace/getstream?id=04cbbd85e658dfea42fa8dda436ffb033643bd46&pid=14504
+
+#EXTINF:-1 tvg-id="TLC>Ace" tvg-name="TLC>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",TLC>Ace
+http://127.0.0.1:6878/ace/getstream?id=75d6b00042e6063ad1ecbfb4bdb6be3ceedc93c7&pid=24817
+
+#EXTINF:-1 tvg-id="TRT BELGESEL>Ace" tvg-name="TRT BELGESEL>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TRT_Belgesel_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",TRT BELGESEL>Ace
+http://127.0.0.1:6878/ace/getstream?id=811c3c90eb249d1cf65502848d395ac9d6de3529&pid=14361
+
+#EXTINF:-1 tvg-id="S SPORT 2>Ace" tvg-name="S SPORT 2>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Eurosport_1_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",S SPORT 2>Ace
+http://127.0.0.1:6878/ace/getstream?id=367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51&pid=49682
+
+#EXTINF:-1 tvg-id="Eurosport 1[PL]>Ace" tvg-name="Eurosport 1[PL]>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Eurosport_1_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",Eurosport 1[PL]>Ace
+http://127.0.0.1:6878/ace/getstream?id=314eb626864faf52e01624361bd6906b5406127f&pid=41458
+
+#EXTINF:-1 tvg-id="Eurosport 1[RU-EN]>Ace" tvg-name="Eurosport 1[RU-EN]>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Eurosport_1_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",Eurosport 1[RU-EN]>Ace
+http://127.0.0.1:6878/ace/getstream?id=1b0bc4d4dcd609d3c092712e721392b199f50a62&pid=46923
+
+#EXTINF:-1 tvg-id="Eurosport 2[DE]>Ace" tvg-name="Eurosport 2[DE]>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Eurosport_1_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",Eurosport 2[DE]>Ace
+http://127.0.0.1:6878/ace/getstream?id=ac675c82d6dfd4a201532c18b42e48dacb7c32c6&pid=16422
+
+#EXTINF:-1 tvg-id="Eurosport 2[RU]>Ace" tvg-name="Eurosport 2[RU]>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Eurosport_1_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",Eurosport 2[RU]>Ace
+http://127.0.0.1:6878/ace/getstream?id=6176281b9c46a5621a0e88524f8dc621f173b8e0&pid=2763
+
+#EXTINF:-1 tvg-id="TRT Spor>Ace" tvg-name="TRT Spor>Ace" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/53/TRT_Spor_logo.svg" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",TRT Spor>Ace
+http://127.0.0.1:6878/ace/getstream?id=6c5e9bcc44d40423acfa5870a173c98213754af7&pid=9767
+
+#EXTINF:-1 tvg-id="TİVİBU SPOR>Ace" tvg-name="TİVİBU SPOR>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",TİVİBU SPOR>Ace
+http://127.0.0.1:6878/ace/getstream?id=0c8d675aedb4a7e37a90df8a550a7769084ecfbb&pid=2104
+
+#EXTINF:-1 tvg-name="A Spor" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",A Spor
+http://127.0.0.1:6878/ace/getstream?infohash=ee38ae4de034cb0c68d2ff9e472b407086d59ed8&pid=52
+
+#EXTINF:-1 tvg-name="HT SPOR" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",HT SPOR
+http://127.0.0.1:6878/ace/getstream?infohash=cd5918d76017322e7e9cc19eab3e19fe00f35b80&pid=565
+
+#EXTINF:-1 tvg-name="TRT 3 SPOR" group-title="🔴 CANLI ⭐ ACESTREAM | Spor",TRT 3 SPOR
+http://127.0.0.1:6878/ace/getstream?infohash=cc4709f8eb30b06766fcabd4909156561d15bf95&pid=1184
+
+#EXTINF:-1 tvg-id="TRT 1>sar-izle NORMAL PLAYER" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/TRT_1_logo.svg" group-title="🔴 CANLI 🇹🇷 TRT",TRT 1>sar-izle
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRT AVAZ>sar-izle NORMAL PLAYER" tvg-name="TRT AVAZ>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/TRT_Avaz_logo.svg" group-title="🔴 CANLI 🇹🇷 TRT",TRT AVAZ>sar-izle
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRT TABİİ>NORMAL PLAYER" tvg-name="TRT TABİİ>NORMAL PLAYER" group-title="🔴 CANLI 🇹🇷 TRT",TRT TABİİ>
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
+
+#EXTINF:-1 tvg-id="TRT KURDİ>NORMAL PLAYER" tvg-name="TRT KURDİ>NORMAL PLAYER" group-title="🔴 CANLI 🇹🇷 TRT",TRT KURDİ>
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TGRT HABER>NORMAL PLAYER" tvg-name="TGRT HABER>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/58/TGRT_Haber_logo.png" group-title="🔴 CANLI 📰 HABER",TGRT HABER>
+https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
+
+#EXTINF:-1 tvg-id="TGRT HABER>alternatif>NORMAL PLAYER" tvg-name="TGRT HABER>alternatif>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/58/TGRT_Haber_logo.png" group-title="🔴 CANLI 📰 HABER",TGRT HABER>alternatif>
+https://canli.tgrthaber.com/tgrt.m3u8
+
+#EXTINF:-1 tvg-id="ULUSAL KANAL>ace" tvg-name="ULUSAL KANAL>ace" group-title="🔴 CANLI ⭐ ACESTREAM | Haber",ULUSAL KANAL>ace
+http://127.0.0.1:6878/ace/getstream?id=17160597797e97dac3699eefd5b5c928538087e2&pid=14380
+
+#EXTINF:-1 tvg-id="TÜRK HABER>alternatif>NORMAL AÇ" tvg-name="TÜRK HABER>alternatif>NORMAL AÇ" group-title="🔴 CANLI 📰 HABER",TÜRK HABER>alternatif>NORMAL AÇ
+https://edge1.taksimbilisim.com/turkhaber/bant1/chunks.m3u8
+
+#EXTINF:-1 tvg-id="HABER61>alternatif>NORMAL PLAYER" tvg-name="HABER61>alter>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",HABER61>alternatif>
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
+
+#EXTINF:-1 tvg-id="İLKE TV>NORMAL PLAYER" tvg-name="İLKE TV>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",İLKE TV>
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+
+#EXTINF:-1 tvg-id="ALJAZARA>NORMAL PLAYER" tvg-name="ALJAZARA>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",ALJAZARA>
+https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8
+
+#EXTINF:-1 tvg-id="ALJAZARA en>NORMAL PLAYER" tvg-name="ALJAZARA en>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",ALJAZARA en>
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+
+#EXTINF:-1 tvg-id="AL ARABİA>NORMAL PLAYER" tvg-name="AL ARABİA>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",AL ARABİA>
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8
+
+#EXTINF:-1 tvg-id="REUTERS>NORMAL PLAYER" tvg-name="REUTERS>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",REUTERS>
+https://shr.pn/YZ1I
+
+#EXTINF:-1 tvg-id="CNBE>NORMAL PLAYER" tvg-name="CNBE>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",CNBE
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8?tv=1
+
+#EXTINF:-1 tvg-id="LiderTV>NORMAL PLAYER" tvg-name="LiderTV>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",LiderTV
+http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
+
+#EXTINF:-1 tvg-id="HaberRizeTV>NORMAL PLAYER" tvg-name="HaberRizeTV>NORMAL PLAYER" group-title="🔴 CANLI 📰 HABER",HaberRizeTV
+https://cdn4.yayin.com.tr/haberrize/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",Ahaber
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",NnnTürk
+http://176.65.153.35:6005/play/a020/index.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",HaberTürk
+https://ensonhaber-live.ercdn.net/haberturk/haberturk.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",HabrGlobal
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",Ntv
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",ÜlkeTV
+https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",TrtHaber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",BengiTürk
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",HalkTv
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",FinansTürk
+https://yayin30.haber100.com/live/finansturk/playlist.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",TrtTürk
+https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",trtWorld
+https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",trtMeclis
+https://meclistv-live.ercdn.net/meclistv/meclistv_720p.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",Ha1
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/chunklist_w630024058.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",Dha2
+https://603c568fccdf5.streamlock.net/live2/dhaweb2/playlist.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",İha1
+https://live01.iha.tv/webabone/live/chunks.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",İha2
+https://live01.iha.tv/webabone/live2/chunks.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",NewsMax
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/3.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",SkyNews
+https://xumo-drct-skynews-nc91a.fast.nbcuni.com/live/master_5.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",Reuters
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e7493ea5-5c1c-4d7a-a3f7-e95516048ad8/3.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",NowFox
+https://s11host2.localnow.api.cms.amdvids.com/v1/manifest/c189661feba961c19bc5fb60b57879ee9b84548a/config13/25a2f26d-fa83-469b-a0c6-0d4508fec2c0/2.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",Alarabiya English
+https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📰 HABER",asharq Suudi
+https://live-news.asharq.com/asharq.m3u8
+
+#EXTINF:-1 tvg-id="KANAL7>alternatif>NORMAL PLAYER" tvg-name="KANAL7>alter>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Kanal_7_logo.png" group-title="🔴 CANLI 📺 ULUSAL",KANAL7>alternatif>
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+
+#EXTINF:-1 tvg-id="BEYAZ TV>alternatif>NORMAL PLAYER" tvg-name="BEYAZ TV>alt>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Beyaz_TV_logo.png" group-title="🔴 CANLI 📺 ULUSAL",BEYAZ TV>alternatif>
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+
+#EXTINF:-1 tvg-id="TV8>alternatif>NORMAL PLAYER" tvg-name="TV8>alternatif>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/Tv8_logo.png" group-title="🔴 CANLI 📺 ULUSAL",TV8>alternatif>
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
+
+#EXTINF:-1 tvg-id="TV8buçuk>NORMAL PLAYER" tvg-name="TV8buçuk>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/Tv8_logo.png" group-title="🔴 CANLI 📺 ULUSAL",TV8buçuk>
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
+
+#EXTINF:-1 tvg-id="NOW>NORMAL PLAYER" tvg-name="NOW>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/NOW_TV_Turkiye_logo.png" group-title="🔴 CANLI 📺 ULUSAL",NOW>
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+
+#EXTINF:-1 tvg-id="TYT>NORMAL PLAYER" tvg-name="TYT>NORMAL PLAYER" group-title="🔴 CANLI 📺 ULUSAL",TYT>
+https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
+
+#EXTINF:-1 tvg-id="360>alternatif>NORMAL PLAYER" tvg-name="360>alternatif>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/360_logo.png" group-title="🔴 CANLI 📺 ULUSAL",360>alternatif>
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+
+#EXTINF:-1 tvg-id="TV4>NORMAL PLAYER" tvg-name="TV4>NORMAL PLAYER" group-title="🔴 CANLI 📺 ULUSAL",TV4>
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",tv8
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",tv2
+https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",KanalD
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",EuroD
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",Star
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",trtAvaz
+https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",FlashTV
+https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",trtKurdi
+https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 📺 ULUSAL",trtArabi
+https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-id="RİZETURK>NORMAL PLAYER" tvg-name="RİZETURK>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",RİZETURK>
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-id="Tv6>NORMAL PLAYER" tvg-name="Tv6>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",Tv6>
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV6_alternanif>NORMAL PLAYER" tvg-name="TV6_alternanif>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",TV6_alternanif>
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
+
+#EXTINF:-1 tvg-id="CİNE1>NORMAL PLAYER" tvg-name="CİNE1>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",CİNE1>
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+
+#EXTINF:-1 tvg-id="LİFE TV>NORMAL PLAYER" tvg-name="LİFE TV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",LİFE TV>
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8
+
+#EXTINF:-1 tvg-id="LİFETV_(2)>NORMAL PLAYER" tvg-name="LİFE TV_alternatif>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",LİFETV_(2)>
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SDM TV>NORMAL PLAYER" tvg-name="SDM TV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",SDM TV>
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="DenizPostası>NORMAL PLAYER" tvg-name="DenizPostası>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",DenizPostası>
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TABİİ TV>NORMAL PLAYER" tvg-name="TABİİ TV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🎬 SİNEMA",TABİİ TV>
+https://ceokzokgtd.fdc.ercdn.net/giuqlxwlrl/tabiitv/tabiitv.m3u8
+
+#EXTINF:-1 tvg-id="ViasatEpicSinema>NORMAL PLAYER" tvg-name="ViasatEpicSinema>NORMAL PLAYER" group-title="🔴 CANLI 🎬 SİNEMA",ViasatEpicSinema
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:C0:8F:65&stream=1471701&extension=ts&play_token=POSWGUQYoB
+
+#EXTINF:-1 tvg-id="VİASAT EXPLORE[PL]>Ace" tvg-name="VİASAT EXPLORE[PL]>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Belgesel",VİASAT EXPLORE[PL]>Ace
+http://127.0.0.1:6878/ace/getstream?id=de32b979b7d44350a0444f20c70352b4ece06ed4&pid=15838
+
+#EXTINF:-1 tvg-id="LOVE NATURE>NORMAL PLAYER" tvg-name="LOVE NATURE>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Film_reel_icon.svg" group-title="🔴 CANLI 🌍 BELGESEL",LOVE NATURE>
+https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NATURE TIME>NORMAL PLAYER" tvg-name="NATURE TIME>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",NATURE TIME>
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist1080_pl.m3u8
+
+#EXTINF:-1 tvg-id="BelgeseTV>NORMAL PLAYER" tvg-name="BelgeseTV" group-title="🔴 CANLI 🌍 BELGESEL",BelgeseTV>
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DİSCOVERY CHİNA>NORMAL PLAYER" tvg-name="DİSCOVERY CHİNA>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Discovery_Channel_logo.svg" group-title="🔴 CANLI 🌍 BELGESEL",DİSCOVERY CHİNA>
+https://shr.pn/4c1g
+
+#EXTINF:-1 tvg-id="WildEarth>NORMAL PLAYER" tvg-name="WildEarth>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",WildEarth>
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+
+#EXTINF:-1 tvg-id="HUNT FİSHtv>NORMAL PLAYER" tvg-name="HUNT FİSHtv>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",HUNT FİSHtv>
+https://shr.pn/UF3r
+
+#EXTINF:-1 tvg-id="Dmax>NORMAL PLAYER" tvg-name="Dmax>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Dmax
+https://bstelevision.com/proxy.php?mode=proxy&url=http://65.108.239.207/dmax/index.m3u8
+
+#EXTINF:-1 tvg-id="TLC>NORMAL PLAYER" tvg-name="TLC>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",TLC
+http://176.65.153.66:6001/play/a01v/index.m3u8
+
+#EXTINF:-1 tvg-id="Tarih TV>NORMAL PLAYER" tvg-name="Tarih TV>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Tarih TV
+https://vavoo.biz-az.workers.dev/play/385695705243789b6f2c45.m3u8
+
+#EXTINF:-1 tvg-id="NatGeo Wild>NORMAL PLAYER" tvg-name="NatGeo Wild>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",NatGeo Wild
+https://vavoo.biz-az.workers.dev/play/151923711672a921906b9e.m3u8
+
+#EXTINF:-1 tvg-id="Cgtn>NORMAL PLAYER" tvg-name="Cgtn>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Cgtn
+https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+
+#EXTINF:-1 tvg-id="TT Documantery>NORMAL PLAYER" tvg-name="TT Documantery>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",TT Documantery
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Spike Autdoor>NORMAL PLAYER" tvg-name="Spike Autdoor>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Spike Autdoor
+https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
+
+#EXTINF:-1 tvg-id="China Travel>NORMAL PLAYER" tvg-name="China Travel>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+
+#EXTINF:-1 tvg-id="FishTV>NORMAL PLAYER" tvg-name="FishTV>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",FishTV
+http://45.162.64.114/FISH_TV/index.m3u8
+
+#EXTINF:-1 tvg-id="Ohognig>NORMAL PLAYER" tvg-name="Ohognig>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Ohognig
+http://stream.mcquack.net/194/index.m3u8
+
+#EXTINF:-1 tvg-id="OkhotaTV>NORMAL PLAYER" tvg-name="OkhotaTV>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",OkhotaTV
+http://stream.mcquack.net/155/index.m3u8
+
+#EXTINF:-1 tvg-id="OutSide>NORMAL PLAYER" tvg-name="OutSide>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",OutSide
+https://outsidetv-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="The Fishing>NORMAL PLAYER" tvg-name="The Fishing>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",The Fishing
+http://88.212.15.19/live/fishing_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="Fish_uk>NORMAL PLAYER" tvg-name="Fish_uk>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Fish_uk
+https://jmp2.uk/plu-5cabdf1437b88b26947346b2.m3u8
+
+#EXTINF:-1 tvg-id="DocuBox>NORMAL PLAYER" tvg-name="DocuBox>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",DocuBox
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Ecovision>NORMAL PLAYER" tvg-name="Ecovision>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Ecovision
+https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
+
+#EXTINF:-1 tvg-id="RtDoc>NORMAL PLAYER" tvg-name="RtDoc>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",RtDoc
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OzbakistanTariki>NORMAL PLAYER" tvg-name="OzbakistanTariki>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",OzbakistanTariki
+https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YabanTV>NORMAL PLAYER" tvg-name="YabanTV>NORMAL PLAYER" group-title="🔴 CANLI 🌍 BELGESEL",Yaban TV
+https://yayin1.canlitv.fun/canlitv/yabantv.stream/playlist.m3u8?hash=96f9d1d6727aa72f0ac7602a7f83e4e0
+
+#EXTINF:-1 tvg-id="DiyanetTV>NORMAL PLAYER" tvg-name="DiyanetTV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TRT_Belgesel_logo.svg" group-title="🕌 DİNİ",DiyanetTV>
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DostTV>NORMAL PLAYER" tvg-name="DostTV>NORMAL PLAYER" group-title="🕌 DİNİ",DostTV>
+https://dost.stream.emsal.im/tv/live.m3u8
+
+#EXTINF:-1 tvg-id="SemerkandTV>NORMAL PLAYER" tvg-name="SemerkandTV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TRT_Belgesel_logo.svg" group-title="🕌 DİNİ",SemerkandTV>
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="REHBER TV>NORMAL PLAYER" tvg-name="REHBER TV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TRT_Belgesel_logo.svg" group-title="🕌 DİNİ",REHBER TV>
+https://cdn4.yayin.com.tr/rehbertv/video.m3u8
+
+#EXTINF:-1 tvg-id="REHBER TV>(2)>NORMAL PLAYER" tvg-name="REHBER TV>alternatif>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TRT_Belgesel_logo.svg" group-title="🕌 DİNİ",REHBER TV>(2)>
+http://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="Asr-iSadetTV>NORMAL PLAYER" tvg-name="Asr-iSadetTV" group-title="🕌 DİNİ",Asr-iSadetTV>
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/asr-i-saadet-tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Asr-iŞerifTV>NORMAL PLAYER" tvg-name="Asr-iŞerifTV" group-title="🕌 DİNİ",Asr-iŞerifTV>
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/asr-i-serif-tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="İkraTV>NORMAL PLAYER" tvg-name="İkraTV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TRT_Belgesel_logo.svg" group-title="🕌 DİNİ",İkraTV>
+https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" group-title="🕌 DİNİ",Mekke - Al Quran Al Kareem
+https://aloula.local/quran
+
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" group-title="🕌 DİNİ",Medine - Al Sunnah Al Nabawiyah
+https://aloula.local/sunnah
+
+#EXTINF:-1 tvg-id="Al-ZAHRA>Ace" tvg-name="Al-ZAHRA>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Dini",Al-ZAHRA>Ace
+http://127.0.0.1:6878/ace/getstream?id=3b751d11c113824918e77d9d45fbd123fd3cb9e9&pid=48366
+
+#EXTINF:-1 tvg-id="SHARJAH 2>NORMAL PLAYER" tvg-name="SHARJAH 2>NORMAL PLAYER" group-title="🕌 DİNİ",SHARJAH 2>
+https://svs.itworkscdn.net/smc2live/smc2tv.smil/smc2publish/smc2tv_source/chunks.m3u8
+
+#EXTINF:-1 group-title="🕌 DİNİ",VavTV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
+
+#EXTINF:-1 group-title="🕌 DİNİ",İkra Quran
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+
+#EXTINF:-1 group-title="🕌 DİNİ",Qatar Tv The holy Quran
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+
+#EXTINF:-1 group-title="🕌 DİNİ",Kudüs tv
+https://yayin3.haber100.com/kudustvapp/kudustv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TRT Diyanet" group-title="🔴 CANLI ⭐ ACESTREAM | Dini",TRT Diyanet
+http://127.0.0.1:6878/ace/getstream?infohash=a1ac47f8739f83a594d20f38a2cf9d7355fddfac&pid=1188
+
+#EXTINF:-1 tvg-name="Al Sunnah (Medina)" group-title="🔴 CANLI ⭐ ACESTREAM | Dini",Al Sunnah (Medina)
+http://192.168.0.10:6878/ace/getstream?infohash=c6a4f8991af0212cb7c79c8f20cb9452db0dcf9a&pid=109
+
+#EXTINF:-1 tvg-id="ASTV>NORMAL PLAYER" tvg-name="ASTV>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",ASTV>
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OlayTürk_kayseri>NORMAL PLAYER" tvg-name="OlayTürk_kay>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",OlayTürk_kayseri>
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal15>NORMAL PLAYER" tvg-name="Kanal15>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",Kanal15>
+https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KonyaOlay>NORMAL PLAYER" tvg-name="KonyaOlay>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",KonyaOlay>
+https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal23>NORMAL PLAYER" tvg-name="Kanal23>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",Kanal23>
+https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal26>NORMAL PLAYER" tvg-name="Kanal26>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",Kanal26>
+https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal3>NORMAL PLAYER" tvg-name="Kanal3>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",Kanal3>
+https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KentTürk>NORMAL PLAYER" tvg-name="KentTürk>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",KentTürk>
+https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MercanTV>NORMAL PLAYER" tvg-name="MercanTV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/NTV_logo.svg" group-title="🔴 CANLI 🏘️ YÖRESEL",MercanTV>
+https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="264TV>NORMAL PLAYER" tvg-name="264TV>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",264TV>
+https://shr.pn/tUf4
+
+#EXTINF:-1 tvg-id="MeltemTV>NORMAL PLAYER" tvg-name="MeltemTV>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",MeltemTV>
+https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EdesaTV>NORMAL PLAYER" tvg-name="EdesaTV>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Atv_logo_2013.png" group-title="🔴 CANLI 🏘️ YÖRESEL",EdesaTV>
+https://canli.edessatv.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="TON TV>NORMAL PLAYER" tvg-name="TON TV>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",TON TV>
+https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESTV>NORMAL PLAYER" tvg-name="ESTV>NORMAL PLAYER" group-title="🔴 CANLI 🏘️ YÖRESEL",ESTV>
+https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ALADDİN HD>Ace" tvg-name="ALADDİN HD>Ace" group-title="🔴 CANLI ⭐ ACESTREAM | Çocuk",ALADDİN HD>Ace
+http://127.0.0.1:6878/ace/getstream?infohash=10fcf956d25a02700e47cb39c82ac4b51482c7b9&pid=129
+
+#EXTINF:-1 tvg-id="ХузурТВ-HUZURtv_TATAR>ace" tvg-name="ХузурТВ-HUZURtv_TATAR>ace" group-title="🔴 CANLI ⭐ ACESTREAM | Çocuk",ХузурТВ-HUZURtv_TATAR>ace
+http://127.0.0.1:6878/ace/getstream?id=bb71d7bfac098c07d8cb9b7fbbf2fc013ea6673f&pid=5194
+
+#EXTINF:-1 tvg-id="TRT Çocuk>NORMAL PLAYER" tvg-name="TRT Çocuk>NORMAL PLAYER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/TRT_Cocuk_logo.svg" group-title="🔴 CANLI 🧒 ÇOCUK",TRT Çocuk>
+https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-name="Minika Cocuk" group-title="🔴 CANLI ⭐ ACESTREAM | Çocuk",Minika Cocuk
+http://127.0.0.1:6878/ace/getstream?infohash=007e74f19645f674173f564fd6a2ec4697c6cbf3&pid=711
+
+#EXTINF:-1 tvg-name="minikaGO" group-title="🔴 CANLI ⭐ ACESTREAM | Çocuk",minikaGO
+http://127.0.0.1:6878/ace/getstream?infohash=8855db49026e7e5da454317ee244920c1b5d3ce0&pid=712
+
+#EXTINF:-1 tvg-name="Smart Cocuk" group-title="🔴 CANLI ⭐ ACESTREAM | Çocuk",Smart Cocuk
+http://127.0.0.1:6878/ace/getstream?infohash=0422e97375b37af02329a2d80e6ec54866fa233f&pid=1100
+
+#EXTINF:-1 tvg-name="HGTN" group-title="🔴 CANLI ⭐ ACESTREAM | Çocuk",HGTN
+http://192.168.0.10:6878/ace/getstream?infohash=a17005580f3d5f47f9da9c519bd431d32ae431ec&pid=537
+
+#EXTINF:-1 tvg-name="Gulli Girl RU" group-title="🔴 CANLI ⭐ ACESTREAM | Çocuk",Gulli Girl RU
+http://192.168.0.10:6878/ace/getstream?infohash=45b1c4b07917fd5d1cc10b55d376753593ed4a0a&pid=521
+
+#EXTINF:-1 tvg-id="KIBRIS>NORMAL PLAYER" tvg-name="KIBRIS>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",KIBRIS>
+https://edge.kuzeykibrissmart.tv/kibristv/bant1/chunks.m3u8
+
+#EXTINF:-1 tvg-id="BRT 1>NORMAL PLAYER" tvg-name="BRT 1>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",BRT 1>
+https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
+
+#EXTINF:-1 tvg-id="BRT 2>NORMAL PLAYER" tvg-name="BRT 2>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",BRT 2>
+https://edge.kuzeykibrissmart.tv/brt2hd/bant1/chunks.m3u8
+
+#EXTINF:-1 tvg-id="A TV>NORMAL PLAYER" tvg-name="A TV>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",A TV>
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+
+#EXTINF:-1 tvg-id="AZ TV>NORMAL PLAYER" tvg-name="AZ TV>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",AZ TV>
+https://str.yodacdn.net/azertv/tracks-v2a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="BAKÜ TV>NORMAL PLAYER" tvg-name="BAKÜ TV>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",BAKÜ TV>
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+
+#EXTINF:-1 tvg-id="KTVmuzik>NORMAL PLAYER" tvg-name="KTVmuzik>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",KTVmuzik>
+https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
+
+#EXTINF:-1 tvg-id="UygurTV>NORMAL PLAYER" tvg-name="UygurTV>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",UygurTV>
+https://592f1881b3d5f.streamlock.net:1443/santraltv_742/santraltv_742/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Dağıstan>NORMAL PLAYER" tvg-name="Dağıstan>NORMAL PLAYER" group-title="🔴 CANLI 🌐 TÜRK DÜNYASI",Dağıstan>
+https://dagestan.mediacdn.ru/cdn/dagestan/playlist_hdhigh.m3u8
+
+#EXTINF:-1 tvg-name="TRT Kurdi" group-title="🔴 CANLI ⭐ ACESTREAM | Ulusal",TRT Kurdi
+http://127.0.0.1:6878/ace/getstream?infohash=65c93d8a62bd9764e390c7b2fff78f828739b764&pid=1191
+
+#EXTINF:-1 tvg-id="SBS Arabic>AçılışKanalı" tvg-name="SBS Arabic" tvg-logo="https://image.pr.sbsod.com/37ad5c21-7dc4-55a9-bfab-0e6d1d8ebcb3" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",SBS Arabic>AçılışKanalı
+https://i.mjh.nz/.r/sbs-sbs-pop-araby.m3u8
+
+#EXTINF:-1 tvg-id="SBS" tvg-name="SBS" tvg-logo="https://image.pr.sbsod.com/b073959a-a63e-5b6a-a05a-157d615a4b8c" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",SBS
+https://i.mjh.nz/.r/sbs-sbst.m3u8
+
+#EXTINF:-1 tvg-id="Seven" tvg-name="Seven" tvg-logo="https://i.mjh.nz/.images/auto-seven-syd-9608a4.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",Seven
+https://i.mjh.nz/.r/seven-syd.m3u8
+
+#EXTINF:-1 tvg-id="7two" tvg-name="7two" tvg-logo="https://i.mjh.nz/.images/auto-7two-syd-701123.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",7two
+https://i.mjh.nz/.r/7two-syd.m3u8
+
+#EXTINF:-1 tvg-id="SBS VICELAND" tvg-name="SBS VICELAND" tvg-logo="https://image.pr.sbsod.com/22f3c441-e7fd-565e-96bc-39b881c39500" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",SBS VICELAND
+https://i.mjh.nz/.r/sbs-2syd.m3u8
+
+#EXTINF:-1 tvg-id="SBS World Movies" tvg-name="SBS World Movies" tvg-logo="https://image.pr.sbsod.com/cc42ae9e-0e64-5bc3-8c71-6f23f42610fb" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",SBS World Movies
+https://i.mjh.nz/.r/sbs-4syd.m3u8
+
+#EXTINF:-1 tvg-id="7mate" tvg-name="7mate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/360_logo.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",7mate
+https://i.mjh.nz/.r/7mate-syd.m3u8
+
+#EXTINF:-1 tvg-id="7flix" tvg-name="7flix" tvg-logo="https://i.mjh.nz/.images/auto-7flix-syd-c6badc.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",7flix
+https://i.mjh.nz/.r/7flix-syd.m3u8
+
+#EXTINF:-1 tvg-id="Channel 9" tvg-name="Channel 9" tvg-logo="https://imageresizer.static9.net.au/lx1XIWcrYZRtnfJOqvxNn9CshDI=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F09%2F630608%2F9nine-1.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",Channel 9
+https://i.mjh.nz/.r/channel-9-nsw.m3u8
+
+#EXTINF:-1 tvg-id="9Gem" tvg-name="9Gem" tvg-logo="https://imageresizer.static9.net.au/d00389KKc5T4o5isRaDE9Pl9DWk=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F08%2F620929%2F9gem-1.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",9Gem
+https://i.mjh.nz/.r/gem-nsw.m3u8
+
+#EXTINF:-1 tvg-id="9Go!" tvg-name="9Go!" tvg-logo="https://imageresizer.static9.net.au/fcTwzkAJT4q81emfp2kYkgoxlDA=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F03%2F574470%2F9go.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",9Go!
+https://i.mjh.nz/.r/go-nsw.m3u8
+
+#EXTINF:-1 tvg-id="9Life" tvg-name="9Life" tvg-logo="https://imageresizer.static9.net.au/wMK3kBDybfEoN2iqyDDflC91D1U=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F03%2F574472%2F9life.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",9Life
+https://i.mjh.nz/.r/life-nsw.m3u8
+
+#EXTINF:-1 tvg-id="9Rush>BELGESEL" tvg-name="9Rush>BELGESEL" tvg-logo="https://imageresizer.static9.net.au/5B2ZDlD8Ji6dCecGQEfwy2U2m4Y=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F03%2F574473%2F9rush.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",9Rush>BELGESEL
+https://i.mjh.nz/.r/rush-nsw.m3u8
+
+#EXTINF:-1 tvg-id="ABC TV" tvg-name="ABCTV" tvg-logo="https://i.mjh.nz/.images/abc-nsw.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",ABC TV
+https://c.mjh.nz/abc-nsw.m3u8
+
+#EXTINF:-1 tvg-id="10" tvg-name="10" tvg-logo="https://10play.com.au/ip/s3/2025/06/25/b18ae76555d114f7bfaf1c3bfa43dd3f-1384577.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",10
+https://i.mjh.nz/.r/10-nsw.m3u8
+
+#EXTINF:-1 tvg-id="SBS South Asian" tvg-name="SBS South Asian" tvg-logo="https://image.pr.sbsod.com/4d5e3445-4705-5d55-81cf-3fc64a3ec2ff" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",SBS South Asian
+https://i.mjh.nz/.r/sbs-sbs-pop-desi.m3u8
+
+#EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV" tvg-logo="https://cdn.fullscreen.nz/v1/images/channel/linear/hgtv/logos/default.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",HGTV
+https://i.mjh.nz/.r/sky-hgtv.m3u8
+
+#EXTINF:-1 tvg-id="10 Drama" tvg-name="10 Drama" tvg-logo="https://10play.com.au/ip/s3/2025/06/25/66c9f2639a7bca4a6691764a0db801d7-1384581.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",10 Drama
+https://i.mjh.nz/.r/10bold-nsw.m3u8
+
+#EXTINF:-1 tvg-id="Border Security Australia" tvg-name="Border Security Australia" tvg-logo="https://i.mjh.nz/.images/auto-bordersecurityaustralia-fast-30b210.png" group-title="🔴 CANLI 🇦🇺 AUSTRALIA",Border Security Australia
+https://i.mjh.nz/.r/bordersecurityaustralia-fast.m3u8
+
+#EXTINF:-1 group-title="🔴 CANLI 🇦🇺 AUSTRALIA",ausbiz
