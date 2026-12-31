@@ -128,7 +128,7 @@ https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 group-title="🎥 SİNEMA" tvg-id="Cine1.tr" tvg-logo="https://cdn.technettv.com/channel/20336/logo_256_1707397598.png" ,Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 group-title="🎥 SİNEMA" tvg-id="tv4" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/a3fcf0f5-818b-4eef-966d-e96780dd9654.png" ,TV 4
-https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
+http://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 #EXTINF:-1 group-title="🎥 SİNEMA" tvg-id="tivi6 tvg-logo="https://tivi6.com.tr/uploads/settings/2026/03/69b468997c5a5_1773430937.jpeg" ,Tivi6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
 #EXTINF:-1 group-title="⚽ SPOR" tvg-id="trtspor" tvg-logo="https://cdn.technettv.com/channel/20770/logo_256_1699963394.png" ,TRT Spor
