@@ -34,7 +34,7 @@ https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-09093
 #EXTINF:-1 group-title="🇹🇷 ULUSAL" tvg-id="a2" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/fee44d61-2476-40ae-89eb-f51a7428789d.png" ,A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_720p.m3u8
 #EXTINF:-1 group-title="🇹🇷 ULUSAL" tvg-id="360" tvg-logo="https://cdn.technettv.com/channel/20637/logo_256_1699962172.png" ,360
-https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
+http://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 group-title="🇹🇷 ULUSAL" tvg-id="beyaztv" tvg-logo="https://cdn.technettv.com/channel/22982/logo_256_1707397409.png" ,Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
 #EXTINF:-1 group-title="🇹🇷 ULUSAL" tvg-id="trtkurdi" tvg-logo="https://cdn.technettv.com/channel/29506/logo_256_1733832080.jpg" ,TRT Kurdî
