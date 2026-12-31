@@ -254,7 +254,7 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/cocuklara-ozel-tv/playl
 #EXTINF:-1 group-title="🍿 EĞLENCE" tvg-id="TempoTV.tr" tvg-logo="https://cdn.technettv.com/channel/20588/logo_256_1699961046.png" ,Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 #EXTINF:-1 group-title="🍿 EĞLENCE" tvg-id="gzt" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/86c1a901-3b47-41e6-bf9b-b433ec170fdd.png" ,GZT TV
-https://mn-nl.mncdn.com/gzttv/gzttv/chunklist.m3u8
+https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
 #EXTINF:-1 group-title="🍿 EĞLENCE" tvg-id="lifetv" tvg-logo="https://cdn.technettv.com/channel/19412/logo_256_1699950927.png" ,LİFE TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8?hash=80345c349971033d5a0f7eb2951b8bd4
 #EXTINF:-1 group-title="🍿 EĞLENCE" tvg-id="SilkwayTV.tr" tvg-logo="https://yt3.googleusercontent.com/xEMqPQPeJLVBW-BHG7Q9beE08mnHT5o653SjgEDOz0YEPG6JP0InmJGUZHQbOxbVUE-c7wHx=s900-c-k-c0x00ffffff-no-rj" ,Silk Way
